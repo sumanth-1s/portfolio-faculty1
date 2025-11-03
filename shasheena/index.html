@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>SHAHEENA K V – Portfolio</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <style>
+/* Enhanced style with dynamic background and premium styling */
+
+:root{
+  --maroon:#6b0f0f;
+  --gold:#d4af37;
+  --lav:#9b59ff;
+  --bg1:#07040a;
+  --card: rgba(255,255,255,0.03);
+  --glass: rgba(255,255,255,0.04);
+  --muted: #d6cfe3;
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  background: linear-gradient(135deg, #1a0b2e 0%, #16213e 25%, #0f3460 50%, #533483 75%, #1a0b2e 100%);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+  color:#eee;
+  font-family:Inter,system-ui,Segoe UI,Roboto,Arial, 'Poppins';
+  line-height:1.5;
+  position: relative;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: 
+    radial-gradient(circle at 20% 50%, rgba(155, 89, 255, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(212, 175, 55, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 40% 20%, rgba(107, 15, 15, 0.1) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(255,255,255,0.03) 2px, rgba(255,255,255,0.03) 4px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+a{color:inherit}
+
+#page{
+  max-width:1100px;
+  margin:0 auto;
+  padding:28px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Enhanced card with glassmorphism */
+.card{
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  padding:18px;
+  border-radius:20px;
+  margin-bottom:22px;
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    0 1px 2px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+  transition: left 0.5s;
+}
+
+.card:hover::before {
+  left: 100%;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 
+    0 20px 60px rgba(155, 89, 255, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    0 1px 3px rgba(0, 0, 0, 0.3);
+  border-color: rgba(155, 89, 255, 0.3);
+}
+
+/* hero */
+.hero{
+  display:flex;
+  gap:28px;
+  align-items:center;
+  padding-top:18px;
+  padding-bottom:18px;
+}
+.hero-left{flex:0 0 320px}
+
+.profile{
+  width:320px;
+  height:320px;
+  object-fit:cover;
+  border-radius:20px;
+  border:4px solid rgba(155, 89, 255, 0.3);
+  box-shadow: 
+    0 20px 60px rgba(0, 0, 0, 0.5),
+    0 0 40px rgba(155, 89, 255, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+.profile:hover {
+  transform: scale(1.05) rotateZ(2deg);
+  border-color: rgba(212, 175, 55, 0.6);
+  box-shadow: 
+    0 30px 80px rgba(0, 0, 0, 0.6),
+    0 0 60px rgba(212, 175, 55, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.hero-right{flex:1}
+
+.title{
+  font-size:34px;
+  color:var(--lav);
+  margin:0 0 6px;
+  text-shadow: 0 0 20px rgba(155, 89, 255, 0.5);
+  animation: titleGlow 3s ease-in-out infinite;
+}
+
+@keyframes titleGlow {
+  0%, 100% { text-shadow: 0 0 20px rgba(155, 89, 255, 0.5); }
+  50% { text-shadow: 0 0 40px rgba(155, 89, 255, 0.8), 0 0 60px rgba(155, 89, 255, 0.4); }
+}
+
+.subtitle{color:var(--muted);margin:0 0 12px}
+.lead{color:var(--muted);margin:0 0 12px}
+
+/* Enhanced buttons with premium effects */
+.buttons{display:flex;gap:10px;flex-wrap:wrap}
+.btn{
+  display:inline-block;
+  padding:10px 16px;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:700;
+  cursor:pointer;
+  border:0;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.btn:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.btn.primary{
+  background:linear-gradient(90deg,var(--lav),#8e6ef8);
+  color:#fff;
+  box-shadow:0 8px 24px rgba(124,58,237,0.12);
+  transition:transform .18s ease, box-shadow .18s;
+}
+.btn.primary:hover{
+  transform:translateY(-4px);
+  box-shadow:0 18px 40px rgba(124,58,237,0.4);
+}
+
+.btn.outline{
+  background:transparent;
+  border:1px solid rgba(255,255,255,0.2);
+  color:#f3e8ff;
+  padding:9px 14px;
+}
+.btn.outline:hover{
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(155, 89, 255, 0.5);
+  transform: translateY(-2px);
+}
+
+.btn.gold{
+  background:linear-gradient(90deg,var(--gold),#f0d36a);
+  color:#2b1050;
+  box-shadow: 0 8px 24px rgba(212, 175, 55, 0.3);
+}
+.btn.gold:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(212, 175, 55, 0.5);
+}
+
+/* section headings */
+.section h2{
+  margin-top:0;
+  color:var(--lav);
+  text-shadow: 0 0 20px rgba(155, 89, 255, 0.4);
+  position: relative;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+.section h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60%;
+  height: 3px;
+  background: linear-gradient(90deg, var(--lav), transparent);
+  border-radius: 2px;
+}
+
+/* Enhanced tables */
+.table-wrap{overflow:auto}
+.info-table{
+  width:100%;
+  border-collapse:collapse;
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.info-table th, .info-table td{
+  padding:12px 10px;
+  border-bottom:1px solid rgba(255,255,255,0.04);
+  text-align:left;
+  color:#222;
+  background:linear-gradient(180deg,#fff,#fafafa);
+  transition: all 0.3s ease;
+}
+.info-table thead th{
+  background:linear-gradient(135deg, #e9e9ff, #f0e9ff);
+  color:#333;
+  border-bottom:2px solid rgba(155, 89, 255, 0.2);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+.info-table tbody td{background:transparent;color:#222}
+
+/* Enhanced awards */
+.award-list .award{
+  padding:12px;
+  border-left:4px solid var(--lav);
+  background:linear-gradient(180deg,#fff,#fafafa);
+  color:#222;
+  border-radius:8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.award-list .award:hover {
+  transform: translateX(10px);
+  border-left-width: 6px;
+  box-shadow: 0 8px 24px rgba(155, 89, 255, 0.3);
+}
+
+/* experience table uses same styles */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.contact-grid input, .contact-grid textarea, .contact-form input, .contact-form textarea{
+  width:100%;
+  padding:10px;
+  border-radius:10px;
+  border:1px solid rgba(255,255,255,0.2);
+  background:rgba(255,255,255,0.05);
+  color:#fff;
+  transition: all 0.3s ease;
+}
+
+.contact-grid input:focus, .contact-grid textarea:focus, 
+.contact-form input:focus, .contact-form textarea:focus {
+  outline: none;
+  border-color: rgba(155, 89, 255, 0.5);
+  background: rgba(255,255,255,0.1);
+  box-shadow: 0 0 20px rgba(155, 89, 255, 0.3);
+}
+
+/* Enhanced social tiles */
+.social-compact{display:flex;gap:8px;margin-top:8px}
+.tile{
+  width:54px;
+  height:54px;
+  border-radius:12px;
+  background:linear-gradient(135deg, #1a1a1a, #2a2a2a);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  font-size:18px;
+  transition:all .35s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor:pointer;
+  box-shadow:0 6px 18px rgba(0,0,0,0.6);
+  position: relative;
+  overflow: hidden;
+}
+
+.tile::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(255,255,255,0.2) 0%, transparent 70%);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.tile:hover::before {
+  opacity: 1;
+}
+
+.tile:hover{
+  transform:translateY(-8px) rotateX(6deg) scale(1.1);
+  box-shadow:0 20px 40px rgba(0,0,0,0.6);
+}
+.tile.facebook:hover{background:linear-gradient(135deg, #1877f2, #145dbf)}
+.tile.linkedin:hover{background:linear-gradient(135deg, #0077b5, #005885)}
+.tile.instagram:hover{background:radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285AEB 90%)}
+
+/* Enhanced cursor */
+.cursor-main{
+  --size:0px;
+  position:fixed;
+  top:calc(var(--size)/-2);
+  left:calc(var(--size)/-2);
+  width:var(--size);
+  height:var(--size);
+  border-radius:999px;
+  pointer-events:none;
+  z-index:9999;
+  background:rgba(156,89,255,0.12);
+  box-shadow:0 0 30px rgba(156,89,255,0.18);
+  transition:top .08s,left .08s;
+}
+@media(min-width:600px){.cursor-main{--size:44px}}
+
+/* Hover highlight effects */
+#page h1, #page h2, #page h3, #page h4, #page p, #page td, #page th, #page li, #page a, #page span {
+  transition: color 0.22s ease, text-shadow 0.22s ease, transform 0.18s ease;
+  color: rgba(255,255,255,0.85);
+}
+
+.info-table tbody td, .info-table tbody th {
+  color: rgba(0,0,0,0.8);
+}
+
+#page h1:hover, #page h2:hover, #page h3:hover, #page h4:hover, #page p:hover, #page td:hover, #page th:hover, #page li:hover, #page a:hover, #page span:hover {
+  color: #ffffff !important;
+  text-shadow: 0 0 12px rgba(255,255,255,0.85);
+  transform: scale(1.02);
+  cursor: pointer;
+}
+
+.info-table tbody tr:hover td, .info-table tbody tr:hover th {
+  color: #fff !important;
+  background: rgba(155, 89, 255, 0.15);
+  box-shadow: inset 0 0 30px rgba(155, 89, 255, 0.1);
+}
+
+/* Footer styling */
+.site-footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+}
+
+/* Floating animation for sections */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.section:nth-child(even) {
+  animation: float 6s ease-in-out infinite;
+}
+
+.section:nth-child(odd) {
+  animation: float 8s ease-in-out infinite;
+}
+
+/* List styling */
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul li {
+  padding: 8px 0;
+  padding-left: 24px;
+  position: relative;
+}
+
+ul li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  color: var(--lav);
+  font-size: 20px;
+  line-height: 1;
+}
+
+/* responsive */
+@media(max-width:920px){
+  .hero{flex-direction:column;align-items:center}
+  .profile{width:240px;height:240px}
+  .contact-grid{grid-template-columns:1fr}
+  .info-table th, .info-table td{font-size:14px;padding:10px}
+}
+  </style>
+</head>
+<body class="dark-bg">
+  <div class="cursor-main" id="cursorMain" aria-hidden="true"></div>
+
+  <main id="page">
+    <header class="hero card">
+      <div class="hero-left">
+        <img src="shaheena.jpg" alt="SHAHEENA K V" class="profile" />
+      </div>
+      <div class="hero-right">
+        <h1 class="title">SHAHEENA K V</h1>
+        <p class="subtitle">Assistant Professor – Acharya Institute of Technology</p>
+        <p class="lead">Committed to teaching excellence and impactful research in Algorithms, AI and Data Analysis. Recognized as Best Teacher Researcher 2022–2023.</p>
+        <div class="buttons">
+          <a class="btn primary" href="#experience">Experience</a>
+          <a class="btn outline" href="#courses">Courses & FDPs</a>
+          <a class="btn gold" href="Shaheena_Resume.pdf" download>Download Resume</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="about" class="section card">
+      <h2>About</h2>
+      <p>SHAHEENA K V is an Assistant Professor at Acharya Institute of Technology. She focuses on Algorithms, Artificial Intelligence, and Educational Technology. She mentors students, supervises projects and participates in quality improvement programs.</p>
+    </section>
+
+    <section id="courses" class="section card">
+      <h2>Continuing Education / Refresher Courses (Selected)</h2>
+      <div class="table-wrap">
+        <table class="info-table">
+          <thead><tr><th>Course Title</th><th>Year</th><th>Institution</th><th>Duration</th></tr></thead>
+          <tbody>
+            <tr><td>Workshop on AI with ML in Bio-Medical</td><td>2024</td><td>IIT Madras</td><td>2</td></tr>
+            <tr><td>FDP on Latest Trend and Technologies in Software Engineering: An Industry Perspective</td><td>2024</td><td>Christ (Deemed to be University), Bangalore</td><td>7</td></tr>
+            <tr><td>FDP on Future Trends & Advances in Emerging Technologies</td><td>2023</td><td>Noida Institute of Engineering & Technology, Greater Noida</td><td>5</td></tr>
+            <tr><td>FDP on Exploring Technological Advancements: A Voyage into Emerging Horizons</td><td>2023</td><td>Sri S.Ramasamy Naidu Memorial College, Sattur</td><td>7</td></tr>
+            <tr><td>Workshop on Using AI+ Tools on Writing Research Papers</td><td>2023</td><td>DATA INSIGHT Consultancy and Training Hub</td><td>1</td></tr>
+            <tr><td>12 week NPTEL Course on Introduction to Algorithms And Analysis</td><td>2023</td><td>IIT Kharagpur</td><td>84</td></tr>
+            <tr><td>Workshop on Advancements in Cyber and Digital Forensics</td><td>2022</td><td>Kerala Police Academy Thrissur</td><td>2</td></tr>
+            <tr><td>Refresher Course in Computer Science</td><td>2022</td><td>MHRD, University of Calicut, Kerala</td><td>14</td></tr>
+            <tr><td>FDP Research Article Writing using LATEX with Hands-on</td><td>2022</td><td>MVSREC, Hyderabad</td><td>5</td></tr>
+            <tr><td>Workshop on Machine Learning and Its Application using Python</td><td>2022</td><td>MES College, Marampally, Aluva</td><td>3</td></tr>
+            <tr><td>Faculty KSP How to Write a Research paper in a Scopus listed journal</td><td>2022</td><td>Rajshree-Institute of Management and Technology</td><td>1</td></tr>
+            <tr><td>FDP on Amazon Web Services (AWS)</td><td>2022</td><td>School of Technology, GITAM, Hyderabad</td><td>7</td></tr>
+            <tr><td>FDP on Recent Trends in Cyber Security and Blockchain</td><td>2022</td><td>Oriental Institute of Science and Technology, Bhopal</td><td>5</td></tr>
+            <tr><td>Short Term Training Programme on Deep Learning Tools and its Applications</td><td>2022</td><td>Sri Sai Ram College, Chennai</td><td>5</td></tr>
+            <tr><td>FDP on Unleashing Emerging Research Trends and Advancements in Computer Science</td><td>2022</td><td>VIT-AP University, Amaravati</td><td>10</td></tr>
+            <tr><td>Workshop on Ethical Hacking and Bug Bounty</td><td>2022</td><td>ICT Academy of Kerala</td><td>1</td></tr>
+            <tr><td>FDP on Emerging and Innovative Approach in Management and IT and Communication in Teaching and Research</td><td>2022</td><td>IIMT College of Management</td><td>7</td></tr>
+            <tr><td>PDP on AN INNOVATIVE TEACHING & LEARNING PRACTICES OF LMS</td><td>2022</td><td>SRM Institute of Science and Technology, Chennai</td><td>7</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="conferences" class="section card">
+      <h2>Conferences Attended (Selected)</h2>
+      <ul>
+        <li>International Conference on Science and Technology for Sustainable Future – Bangalore (29-05-24)</li>
+        <li>Three-Day International Conference for Technological Exploration and Learning in Artificial Intelligence (INTELIX-24) – Thrissur (04-03-24)</li>
+        <li>International Conference for Advanced Computational Research and Innovations (ICACRI-24) – Palakkad (16-02-24)</li>
+        <li>Two-Day International Conference on Deep Dive into Data Science – Thrissur (23-02-23)</li>
+        <li>11th National Conference on Intelligent Computing – Coimbatore (15-02-23)</li>
+      </ul>
+    </section>
+
+    <section id="awards" class="section card">
+      <h2>Awards & Commendations</h2>
+      <div class="award-list">
+        <div class="award"><strong>Best Teacher Researcher</strong> – Ansar Women's College (Internal), 2022–2023</div>
+      </div>
+    </section>
+
+    <section id="experience" class="section card">
+      <h2>Past Positions Held (Before Present Assignment)</h2>
+      <div class="table-wrap">
+        <table class="info-table">
+          <thead><tr><th>Designation</th><th>From</th><th>To</th><th>Institution / Organization</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>IGNOU TEE Evaluator</td><td>12-02-23</td><td>01-01-70</td><td>IGNOU</td><td>present</td></tr>
+            <tr><td>Lecturer</td><td>01-06-07</td><td>31-03-08</td><td>Ansar Womens College, Perumpilavu</td><td>past</td></tr>
+            <tr><td>IGNOU TEE Observer</td><td>16-09-20</td><td>01-01-70</td><td>IGNOU</td><td>present</td></tr>
+            <tr><td>IGNOU Academic Counselor</td><td>01-07-18</td><td>01-01-70</td><td>IGNOU</td><td>present</td></tr>
+            <tr><td>Assistant Professor</td><td>10-10-12</td><td>31-03-24</td><td>Ansar Womens College, Perumpilavu</td><td>past</td></tr>
+            <tr><td>Assistant Professor & HoD</td><td>01-12-11</td><td>09-10-12</td><td>Assabah Arts and Science College, Valayamkulam, Kerala</td><td>past</td></tr>
+            <tr><td>ICT Lecturer</td><td>04-03-10</td><td>30-11-11</td><td>MI Training College, PuduPonnani, Kerala</td><td>past</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="contact" class="section card">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div>
+          <p><strong>Office</strong><br>Ansar Women's College • Perumpilavu, Kerala</p>
+          <p><strong>Email</strong><br><a href="mailto:shaheena@example.com">shaheena@example.com</a></p>
+          <div class="social-compact">
+            <div class="tile facebook" title="Facebook"><i class="fab fa-facebook-f"></i></div>
+            <div class="tile linkedin" title="LinkedIn"><i class="fab fa-linkedin-in"></i></div>
+            <div class="tile instagram" title="Instagram"><i class="fab fa-instagram"></i></div>
+          </div>
+        </div>
+        <div>
+          <form onsubmit="event.preventDefault(); alert('Demo: message received'); this.reset();" class="contact-form">
+            <label>Name</label>
+            <input required name="name" />
+            <label>Email</label>
+            <input required type="email" name="email" />
+            <label>Message</label>
+            <textarea required name="message"></textarea>
+            <div style="margin-top:10px"><button class="btn primary" type="submit">Send Message</button></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">© 2025 SHAHEENA K V – Ansar Women's College</footer>
+  </main>
+
+<script>
+/* script.js – cursor and small interactions */
+(function(){
+  const cursor = document.getElementById('cursorMain');
+  window.addEventListener('mousemove', (e) => {
+    const size = parseInt(getComputedStyle(cursor).getPropertyValue('--size')) || 0;
+    cursor.style.left = (e.clientX - size/2) + 'px';
+    cursor.style.top = (e.clientY - size/2) + 'px';
+  });
+
+  // make social tiles clickable (placeholder links)
+  document.querySelectorAll('.tile').forEach(t => {
+    t.addEventListener('click', ()=>{
+      if(t.classList.contains('facebook')) window.open('https://facebook.com','_blank');
+      if(t.classList.contains('linkedin')) window.open('https://linkedin.com','_blank');
+      if(t.classList.contains('instagram')) window.open('https://instagram.com','_blank');
+    });
+  });
+})();
+</script>
+</body>
+</html>
